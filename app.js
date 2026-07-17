@@ -20,27 +20,27 @@
   };
 
   const roles = [
-    {id:'tech', label:'技术 / 研发', desc:'关注模型、芯片、开源与技术趋势', icon:'⌘'},
-    {id:'product', label:'产品 / 创业', desc:'寻找产品灵感、Agent 与商业落地', icon:'◇'},
-    {id:'investor', label:'投资 / 战略', desc:'关注赛道格局、融资与产业机会', icon:'↗'},
-    {id:'industry', label:'产业 / 制造', desc:'寻找可落地方案、设备与合作伙伴', icon:'▦'},
-    {id:'media', label:'媒体 / 内容', desc:'寻找热点、人物与可传播案例', icon:'◉'},
-    {id:'student', label:'学生 / 研究者', desc:'关注前沿研究、人才与职业机会', icon:'◎'}
+    {id:'tech', label:'技术 / 研发', desc:'关注模型、芯片、开源与技术趋势', icon:'💻'},
+    {id:'product', label:'产品 / 创业', desc:'寻找产品灵感、Agent 与商业落地', icon:'🚀'},
+    {id:'investor', label:'投资 / 战略', desc:'关注赛道格局、融资与产业机会', icon:'📈'},
+    {id:'industry', label:'产业 / 制造', desc:'寻找可落地方案、设备与合作伙伴', icon:'🏗️'},
+    {id:'media', label:'媒体 / 内容', desc:'寻找热点、人物与可传播案例', icon:'🎤'},
+    {id:'student', label:'学生 / 研究者', desc:'关注前沿研究、人才与职业机会', icon:'📚'}
   ];
 
   const interests = [
-    {id:'llm', label:'大模型与 Agent', icon:'✦', categories:['大模型与生成式AI'], tracks:['大模型与AI基础'], keywords:['大模型','agent','智能体','多模态','token','agi','认知智能','模型架构','kimi','minimax']},
-    {id:'compute', label:'算力、芯片与云', icon:'▦', categories:['算力·芯片·基础设施'], tracks:['算力与AI芯片'], keywords:['芯片','算力','gpu','tpu','risc-v','智算','光计算','服务器','数据中心','云']},
-    {id:'robot', label:'机器人与具身智能', icon:'⌁', categories:['机器人与智能硬件'], tracks:['机器人与具身智能'], keywords:['机器人','具身','人形','physical ai','灵巧手','四足','运动控制']},
-    {id:'auto', label:'智能汽车与自动驾驶', icon:'◈', categories:['智能网联汽车'], tracks:['机器人与具身智能','产业与工业智能化'], keywords:['汽车','自动驾驶','座舱','车路云','低空','无人驾驶']},
-    {id:'industry', label:'工业与企业智能化', icon:'▤', categories:['行业AI应用','企业服务与营销'], tracks:['产业与工业智能化'], keywords:['工业','制造','企业','供应链','数字化','物流','零售','中小企业']},
-    {id:'aigc', label:'AIGC、影视与内容', icon:'◐', categories:['大模型与生成式AI','企业服务与营销'], tracks:['内容创意与AIGC'], keywords:['aigc','影视','视频','内容','广告','营销','创意','设计','媒体','微短剧']},
-    {id:'health', label:'医疗与生命科学', icon:'✚', categories:['行业AI应用'], tracks:['医疗与生命科学'], keywords:['医疗','医药','生命','健康','医院','影像','制药','生物']},
-    {id:'education', label:'教育与人才', icon:'△', categories:['行业AI应用','机构与平台'], tracks:['教育与人才发展'], keywords:['教育','人才','高校','青年','学习','培训','研究']},
-    {id:'finance', label:'金融、投资与创业', icon:'↗', categories:['企业服务与营销','机构与平台'], tracks:['金融与科技投资'], keywords:['融资','投资','金融','资本','创投','创业','商业化','企业家']},
-    {id:'governance', label:'治理、安全与政策', icon:'◫', categories:['机构与平台'], tracks:['治理标准与政策'], keywords:['治理','安全','标准','政策','合规','伦理','法律','可信']},
-    {id:'science', label:'科学智能与前沿研究', icon:'⌬', categories:['AI技术与算法','机构与平台'], tracks:['前沿科技与探索'], keywords:['科学','量子','材料','数学','科研','基础研究','ai4s','空间智能']},
-    {id:'green', label:'能源与可持续发展', icon:'⌁', categories:['行业AI应用'], tracks:['能源与可持续发展'], keywords:['能源','电力','绿色','低碳','核能','船海','双碳','可持续']}
+    {id:'llm', label:'大模型与 Agent', icon:'🧠', categories:['大模型与生成式AI'], tracks:['大模型与AI基础'], keywords:['大模型','agent','智能体','多模态','token','agi','认知智能','模型架构','kimi','minimax']},
+    {id:'compute', label:'算力、芯片与云', icon:'🖥️', categories:['算力·芯片·基础设施'], tracks:['算力与AI芯片'], keywords:['芯片','算力','gpu','tpu','risc-v','智算','光计算','服务器','数据中心','云']},
+    {id:'robot', label:'机器人与具身智能', icon:'🤖', categories:['机器人与智能硬件'], tracks:['机器人与具身智能'], keywords:['机器人','具身','人形','physical ai','灵巧手','四足','运动控制']},
+    {id:'auto', label:'智能汽车与自动驾驶', icon:'🚗', categories:['智能网联汽车'], tracks:['机器人与具身智能','产业与工业智能化'], keywords:['汽车','自动驾驶','座舱','车路云','低空','无人驾驶']},
+    {id:'industry', label:'工业与企业智能化', icon:'🏭', categories:['行业AI应用','企业服务与营销'], tracks:['产业与工业智能化'], keywords:['工业','制造','企业','供应链','数字化','物流','零售','中小企业']},
+    {id:'aigc', label:'AIGC、影视与内容', icon:'🎬', categories:['大模型与生成式AI','企业服务与营销'], tracks:['内容创意与AIGC'], keywords:['aigc','影视','视频','内容','广告','营销','创意','设计','媒体','微短剧']},
+    {id:'health', label:'医疗与生命科学', icon:'💊', categories:['行业AI应用'], tracks:['医疗与生命科学'], keywords:['医疗','医药','生命','健康','医院','影像','制药','生物']},
+    {id:'education', label:'教育与人才', icon:'🎓', categories:['行业AI应用','机构与平台'], tracks:['教育与人才发展'], keywords:['教育','人才','高校','青年','学习','培训','研究']},
+    {id:'finance', label:'金融、投资与创业', icon:'💰', categories:['企业服务与营销','机构与平台'], tracks:['金融与科技投资'], keywords:['融资','投资','金融','资本','创投','创业','商业化','企业家']},
+    {id:'governance', label:'治理、安全与政策', icon:'🛡️', categories:['机构与平台'], tracks:['治理标准与政策'], keywords:['治理','安全','标准','政策','合规','伦理','法律','可信']},
+    {id:'science', label:'科学智能与前沿研究', icon:'🔬', categories:['AI技术与算法','机构与平台'], tracks:['前沿科技与探索'], keywords:['科学','量子','材料','数学','科研','基础研究','ai4s','空间智能']},
+    {id:'green', label:'能源与可持续发展', icon:'🌱', categories:['行业AI应用'], tracks:['能源与可持续发展'], keywords:['能源','电力','绿色','低碳','核能','船海','双碳','可持续']}
   ];
 
   const goals = [
@@ -53,9 +53,9 @@
   ];
 
   const trackColors = {
-    '综合论坛':'#6d28d9','大模型与AI基础':'#8b5cf6','产业与工业智能化':'#e47c18','算力与AI芯片':'#16815a',
-    '教育与人才发展':'#a66b00','治理标准与政策':'#2f67c8','前沿科技与探索':'#c53f85','机器人与具身智能':'#ce4d4d',
-    '金融与科技投资':'#b66b08','内容创意与AIGC':'#9e47b5','能源与可持续发展':'#137c79','医疗与生命科学':'#c7476e','女性与多元发展':'#8052c4'
+    '综合论坛':'#f05c8f','大模型与AI基础':'#8d6fd1','产业与工业智能化':'#ef8f2a','算力与AI芯片':'#2fa86e',
+    '教育与人才发展':'#d19c12','治理标准与政策':'#3f7fdc','前沿科技与探索':'#e0559d','机器人与具身智能':'#e8595f',
+    '金融与科技投资':'#b07b23','内容创意与AIGC':'#a55bd6','能源与可持续发展':'#1ba39c','医疗与生命科学':'#d94f6d','女性与多元发展':'#9a6ae8'
   };
 
   const defaultProfile = {role:'product', interests:['llm','robot','industry'], goals:['learn','product']};
@@ -179,10 +179,10 @@
       </section>
 
       <section class="metric-strip">
-        <div class="metric"><span class="metric-icon">✦</span><span><strong>${getSelectedInterests().length}</strong><small>个兴趣方向</small></span></div>
-        <div class="metric"><span class="metric-icon">⌖</span><span><strong>${recExhibitors.filter(e=>e.featured).length}</strong><small>家头部重点展商</small></span></div>
-        <div class="metric"><span class="metric-icon">◷</span><span><strong>${route.length}</strong><small>${day} 推荐节点</small></span></div>
-        <div class="metric"><span class="metric-icon">✓</span><span><strong>${state.savedEvents.size+state.savedExhibitors.size}</strong><small>项已加入计划</small></span></div>
+        <div class="metric"><span class="metric-icon">🎯</span><span><strong>${getSelectedInterests().length}</strong><small>个兴趣方向</small></span></div>
+        <div class="metric"><span class="metric-icon">🏆</span><span><strong>${recExhibitors.filter(e=>e.featured).length}</strong><small>家头部重点展商</small></span></div>
+        <div class="metric"><span class="metric-icon">🗺️</span><span><strong>${route.length}</strong><small>${day} 推荐节点</small></span></div>
+        <div class="metric"><span class="metric-icon">🎒</span><span><strong>${state.savedEvents.size+state.savedExhibitors.size}</strong><small>项已加入计划</small></span></div>
       </section>
 
       <section class="section">
@@ -216,13 +216,13 @@
   function renderEventRecommendCard(e){
     const result=scoreEvent(e);
     const saved=state.savedEvents.has(e.id);
-    const color=trackColors[e.track]||'#6527b8';
+    const color=trackColors[e.track]||'#8d6fd1';
     const official=getOfficialRecord(e);
     return `<article class="card recommend-card" style="--accent:${color};--accent-soft:${hexToSoft(color)}" data-open-event="${e.id}">
       <div class="card-top"><span class="category-tag">${escapeHtml(e.track)}</span><span class="card-top-right"><span class="source-badge ${official?'official':'table-only'}">${official?'官方详情':'日程表'}</span><span class="score-badge">${result.display}</span></span></div>
       <h3>${escapeHtml(e.name_cn)}</h3><p class="subline">${escapeHtml(e.date)} · ${escapeHtml(e.time_start)}–${escapeHtml(e.time_end)} · ${escapeHtml(e.venue)}</p>
       <div class="reason"><strong>个性化匹配：</strong>${escapeHtml(result.reason)}</div>
-      <div class="card-footer"><span class="booth-code">${escapeHtml(e.location_cn||e.venue)}</span><button class="star-button ${saved?'active':''}" data-action="toggle-event" data-id="${e.id}" aria-label="收藏论坛">${saved?'★':'☆'}</button></div>
+      <div class="card-footer"><span class="location-text">${escapeHtml(e.location_cn||e.venue)}</span><button class="star-button ${saved?'active':''}" data-action="toggle-event" data-id="${e.id}" aria-label="收藏论坛">${saved?'★':'☆'}</button></div>
     </article>`;
   }
 
@@ -246,7 +246,7 @@
 
     els.page.innerHTML=`
       <div class="toolbar">
-        <div class="search-box"><svg viewBox="0 0 24 24"><path d="m21 21-4.3-4.3m2.3-5.2a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0Z"/></svg><input id="exhibitorSearch" value="${escapeAttr(state.explore.query)}" placeholder="搜公司、展位、产品方向……" /></div>
+        <div class="search-box"><svg viewBox="0 0 8 8" shape-rendering="crispEdges"><path d="M2 0h3v1H2zM1 1h1v1H1zM5 1h1v1H5zM1 2h1v1H1zM5 2h1v1H5zM1 3h1v1H1zM5 3h1v1H5zM2 4h3v1H2zM5 5h2v1H5zM6 6h2v1H6z"/></svg><input id="exhibitorSearch" value="${escapeAttr(state.explore.query)}" placeholder="搜公司、展位、产品方向……" /></div>
         <select id="categoryFilter" class="select-control"><option value="all">全部行业</option>${categories.map(c=>`<option ${state.explore.category===c?'selected':''} value="${escapeAttr(c)}">${escapeHtml(c)}</option>`).join('')}</select>
         <button class="button secondary small" data-action="only-recommended">只看推荐</button>
         <button class="button primary small" data-action="open-profile">调整兴趣</button>
@@ -266,7 +266,7 @@
   }
 
   function renderFloorplan(hall,selected){
-    if(!hall) return '<div class="no-plan"><div class="no-plan-card"><div class="big-icon">▦</div><h3>未找到展厅信息</h3><p>请从左侧选择其他展厅。</p></div></div>';
+    if(!hall) return '<div class="no-plan"><div class="no-plan-card"><div class="big-icon">🗺️</div><h3>未找到展厅信息</h3><p>请从左侧选择其他展厅。</p></div></div>';
     if(hall.planType==='schematic') return renderSchematicHall(hall,selected);
 
     const points=buildImageMapPoints(state.explore.hallId,selected);
@@ -279,7 +279,7 @@
     </div>`:'';
 
     return `<div class="floorplan-top"><div class="floorplan-title"><strong>${escapeHtml(hall.title)}</strong><small>${escapeHtml(hall.planLabel||'平面图')} · 滚轮缩放 / 拖动平移</small></div><div class="map-controls"><button class="map-control" data-action="map-zoom-out" title="缩小">−</button><button class="map-control" data-action="map-reset" title="重置">⌂</button><button class="map-control" data-action="map-zoom-in" title="放大">＋</button></div></div>
-      <div id="mapViewport" class="map-viewport"><div id="mapStage" class="map-stage"><img id="floorplanImage" src="${hall.image}" alt="${escapeAttr(hall.title)}平面图" draggable="false"/><div class="hotspot-layer">${points.map(p=>`<button class="map-hotspot ${p.quality==='calibrated'?'calibrated':'estimated'} ${p.saved?'saved':''} ${selected?.id===p.e.id?'active':''}" style="left:${p.x}%;top:${p.y}%;--marker-color:${categoryColor(p.e.category)}" data-action="hotspot" data-id="${p.e.id}" aria-label="${escapeAttr(p.e.shortName)}"><span class="hotspot-label"><b>${escapeHtml(p.e.shortName)}</b><small>${escapeHtml(p.e.booth)} · ${escapeHtml(p.positionLabel)}</small></span></button>`).join('')}</div></div></div>
+      <div id="mapViewport" class="map-viewport"><div id="mapStage" class="map-stage"><img id="floorplanImage" src="${hall.image}" alt="${escapeAttr(hall.title)}平面图" draggable="false"/><div class="hotspot-layer">${points.map(p=>`<button class="map-hotspot ${p.quality==='calibrated'?'calibrated':'estimated'} ${p.saved?'saved':''} ${selected?.id===p.e.id?'active':''} ${p.x<25?'label-left':p.x>75?'label-right':''} ${p.y<25?'label-below':''}" style="left:${p.x}%;top:${p.y}%;--marker-color:${categoryColor(p.e.category)}" data-action="hotspot" data-id="${p.e.id}" aria-label="${escapeAttr(p.e.shortName)}"><span class="hotspot-label"><b>${escapeHtml(p.e.shortName)}</b><small>${escapeHtml(p.e.booth)} · ${escapeHtml(p.positionLabel)}</small></span></button>`).join('')}</div></div></div>
       ${selection}
       <div class="map-hint"><span class="legend-dot calibrated"></span>校准点位 <span class="legend-dot estimated"></span>编码分区推算 · 选择展商后自动居中</div>`;
   }
@@ -469,16 +469,16 @@
       </section>
       <div class="date-tabs">${dates.map(d=>`<button class="date-tab ${d===state.schedule.date?'active':''}" data-action="set-date" data-date="${d}"><strong>${d.replace('月',' / ').replace('日','')}</strong><small>${dateCounts[d]||0} 场论坛</small></button>`).join('')}</div>
       <div class="toolbar">
-        <div class="search-box"><svg viewBox="0 0 24 24"><path d="m21 21-4.3-4.3m2.3-5.2a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0Z"/></svg><input id="eventSearch" value="${escapeAttr(state.schedule.query)}" placeholder="搜论坛名称、场馆或赛道……" /></div>
+        <div class="search-box"><svg viewBox="0 0 8 8" shape-rendering="crispEdges"><path d="M2 0h3v1H2zM1 1h1v1H1zM5 1h1v1H5zM1 2h1v1H1zM5 2h1v1H5zM1 3h1v1H1zM5 3h1v1H5zM2 4h3v1H2zM5 5h2v1H5zM6 6h2v1H6z"/></svg><input id="eventSearch" value="${escapeAttr(state.schedule.query)}" placeholder="搜论坛名称、场馆或赛道……" /></div>
         <select id="venueFilter" class="select-control"><option value="all">全部场馆</option>${venues.map(v=>`<option ${state.schedule.venue===v?'selected':''} value="${escapeAttr(v)}">${escapeHtml(v)}</option>`).join('')}</select>
         <button class="button primary small" data-action="smart-plan" data-date="${state.schedule.date}">智能排程</button>
       </div>
-      <div class="track-filter"><button class="track-chip ${state.schedule.track==='all'?'active':''}" style="--track-color:#6527b8" data-action="set-track" data-track="all">全部赛道</button>${allTracks.map(t=>`<button class="track-chip ${state.schedule.track===t?'active':''}" style="--track-color:${trackColors[t]||'#6527b8'}" data-action="set-track" data-track="${escapeAttr(t)}">${escapeHtml(t)}</button>`).join('')}</div>
+      <div class="track-filter"><button class="track-chip ${state.schedule.track==='all'?'active':''}" style="--track-color:#8d6fd1" data-action="set-track" data-track="all">全部赛道</button>${allTracks.map(t=>`<button class="track-chip ${state.schedule.track===t?'active':''}" style="--track-color:${trackColors[t]||'#8d6fd1'}" data-action="set-track" data-track="${escapeAttr(t)}">${escapeHtml(t)}</button>`).join('')}</div>
       <div class="timeline-list">${list.length?Object.entries(groups).map(([time,events])=>`<div class="time-block"><div class="time-label">${escapeHtml(time)}</div><div class="time-events">${events.map(renderEventCard).join('')}</div></div>`).join(''):`<div class="empty-panel">当前筛选没有论坛。换一个赛道或关键词试试。</div>`}</div>`;
   }
 
   function renderEventCard(e){
-    const saved=state.savedEvents.has(e.id);const score=scoreEvent(e);const color=trackColors[e.track]||'#6527b8';const official=getOfficialRecord(e);
+    const saved=state.savedEvents.has(e.id);const score=scoreEvent(e);const color=trackColors[e.track]||'#8d6fd1';const official=getOfficialRecord(e);
     return `<article class="event-card" style="--track-color:${color}" data-open-event="${e.id}"><button class="star-button ${saved?'active':''}" data-action="toggle-event" data-id="${e.id}">${saved?'★':'☆'}</button><div class="event-card-head"><span class="event-track">${escapeHtml(e.track)}</span><span class="source-badge ${official?'official':'table-only'}">${official?'官方详情':'日程表'}</span></div><h3>${escapeHtml(e.name_cn)}</h3><div class="event-meta"><span>${escapeHtml(e.time_start)}–${escapeHtml(e.time_end)}</span><span>📍 ${escapeHtml(e.venue)}</span><span>${escapeHtml(e.location_cn||'')}</span></div>${score.raw>0?`<div class="event-score">个性化匹配 ${score.display} · ${escapeHtml(score.shortReason)}</div>`:''}</article>`;
   }
 
@@ -497,7 +497,7 @@
   }
 
   function renderPlanEvent(e,conflict){
-    return `<div class="plan-item" data-open-event="${e.id}"><div><h4>${escapeHtml(e.name_cn)}</h4><p>${escapeHtml(e.time_start)}–${escapeHtml(e.time_end)} · ${escapeHtml(e.venue)} · ${escapeHtml(e.location_cn||'')}</p>${conflict?'<div class="conflict">⚠ 与另一场已收藏论坛时间重叠，建议二选一或预留转场时间。</div>':''}</div><div class="plan-item-actions"><span class="event-track" style="--track-color:${trackColors[e.track]||'#6527b8'}">${escapeHtml(e.track)}</span><button class="remove-button" data-action="toggle-event" data-id="${e.id}">移除</button></div></div>`;
+    return `<div class="plan-item" data-open-event="${e.id}"><div><h4>${escapeHtml(e.name_cn)}</h4><p>${escapeHtml(e.time_start)}–${escapeHtml(e.time_end)} · ${escapeHtml(e.venue)} · ${escapeHtml(e.location_cn||'')}</p>${conflict?'<div class="conflict">⚠ 与另一场已收藏论坛时间重叠，建议二选一或预留转场时间。</div>':''}</div><div class="plan-item-actions"><span class="event-track" style="--track-color:${trackColors[e.track]||'#8d6fd1'}">${escapeHtml(e.track)}</span><button class="remove-button" data-action="toggle-event" data-id="${e.id}">移除</button></div></div>`;
   }
 
   function renderPlanExhibitor(e){
@@ -584,7 +584,7 @@
 
   function openEvent(id){
     const e=state.events.find(x=>Number(x.id)===Number(id));if(!e)return;
-    const saved=state.savedEvents.has(Number(id)),score=scoreEvent(e),color=trackColors[e.track]||'#6527b8';
+    const saved=state.savedEvents.has(Number(id)),score=scoreEvent(e),color=trackColors[e.track]||'#8d6fd1';
     const official=getOfficialRecord(e);const hasOfficial=Boolean(official);const officialUrl=official?.official_url||OFFICIAL_FORUM_URL;
     els.drawerType.textContent='论坛详情';
     els.drawerContent.innerHTML=`<h2 class="detail-title">${escapeHtml(e.name_cn)}</h2>${e.name_en?`<p class="detail-en">${escapeHtml(e.name_en)}</p>`:''}
@@ -634,7 +634,7 @@
     state.profile=JSON.parse(JSON.stringify(draftProfile));localStorage.setItem(STORAGE.profile,JSON.stringify(state.profile));updateProfileChrome();closeProfile();render();showToast('兴趣画像已更新，推荐已重新计算');
   }
   function updateProfileChrome(){
-    const r=getRole();const selected=getSelectedInterests();els.profileRoleLabel.textContent=r.label;els.profileInterestLabel.textContent=selected.slice(0,2).map(x=>x.label).join(' · ')+(selected.length>2?` +${selected.length-2}`:'');els.profileAvatar.textContent=r.label.slice(0,1);
+    const r=getRole();const selected=getSelectedInterests();els.profileRoleLabel.textContent=r.label;els.profileInterestLabel.textContent=selected.slice(0,2).map(x=>x.label).join(' · ')+(selected.length>2?` +${selected.length-2}`:'');els.profileAvatar.textContent=r.icon;
   }
   function getRole(){return roles.find(r=>r.id===state.profile.role)||roles[1];}
   function getSelectedInterests(){return interests.filter(i=>state.profile.interests.includes(i.id));}
@@ -925,7 +925,7 @@
     try{const input=document.createElement('textarea');input.value=String(text||'');input.setAttribute('readonly','');input.style.position='fixed';input.style.opacity='0';document.body.appendChild(input);input.select();const ok=document.execCommand('copy');input.remove();return ok;}catch(_){return false;}
   }
 
-  function categoryColor(category){const map={'大模型与生成式AI':'#6d28d9','AI技术与算法':'#3b67ba','算力·芯片·基础设施':'#177a52','机器人与智能硬件':'#c84f4f','智能网联汽车':'#d97706','行业AI应用':'#0f7b79','企业服务与营销':'#9b4c9f','机构与平台':'#667085'};return map[category]||'#6527b8';}
+  function categoryColor(category){const map={'大模型与生成式AI':'#8d6fd1','AI技术与算法':'#3f7fdc','算力·芯片·基础设施':'#2fa86e','机器人与智能硬件':'#e8595f','智能网联汽车':'#ef8f2a','行业AI应用':'#1ba39c','企业服务与营销':'#c65fc4','机构与平台':'#8a8296'};return map[category]||'#8d6fd1';}
   function hexToSoft(hex){const h=hex.replace('#','');if(h.length!==6)return'#f0e8fb';const r=parseInt(h.slice(0,2),16),g=parseInt(h.slice(2,4),16),b=parseInt(h.slice(4,6),16);return `rgb(${Math.round(r+(255-r)*.88)},${Math.round(g+(255-g)*.88)},${Math.round(b+(255-b)*.88)})`;}
   function eventDateISO(date){const d=(date.match(/7月(\d+)日/)||[])[1]||'18';return `2026-07-${String(d).padStart(2,'0')}`;}
   function sortEvents(a,b){return a.date.localeCompare(b.date,'zh-CN')||toMinutes(a.time_start)-toMinutes(b.time_start);}

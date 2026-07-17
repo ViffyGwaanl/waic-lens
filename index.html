@@ -3,11 +3,16 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
-  <meta name="theme-color" content="#5b21b6" />
-  <meta name="description" content="WAIC 2026 交互式展馆、展商与日程导航；论坛基础数据来自项目内置 Excel，官方详情只展示可核验来源" />
-  <title>WAIC Lens · 展馆与官方详情严格模式</title>
+  <meta name="theme-color" content="#2b2438" />
+  <meta name="description" content="WAIC 2026 像素风交互式展馆、展商与日程导航；论坛基础数据来自项目内置 Excel，官方详情只展示可核验来源" />
+  <title>WAIC Lens · 像素逛展手册</title>
   <link rel="manifest" href="manifest.webmanifest" />
   <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" crossorigin="anonymous" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/fusion-pixel-12px-proportional-sc@5.2.5/400.css" crossorigin="anonymous" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -15,30 +20,30 @@
     <aside class="sidebar" aria-label="主导航">
       <a class="brand" href="#recommend" data-nav="recommend" aria-label="WAIC Lens 首页">
         <span class="brand-mark">W</span>
-        <span class="brand-copy"><strong>WAIC Lens</strong><small>展馆 × 日程 × 兴趣</small></span>
+        <span class="brand-copy"><strong>WAIC LENS</strong><small>像素逛展手册 · 2026</small></span>
       </a>
 
       <nav class="side-nav">
         <button class="nav-item active" data-view="recommend">
-          <span class="nav-icon" aria-hidden="true">✦</span><span>为我推荐</span>
+          <span class="nav-icon" aria-hidden="true"><svg class="px-icon" viewBox="0 0 8 8" shape-rendering="crispEdges"><path d="M1 1h2v1H1zM5 1h2v1H5zM0 2h8v2H0zM1 4h6v1H1zM2 5h4v1H2zM3 6h2v1H3z"/></svg></span><span>为我推荐</span>
         </button>
         <button class="nav-item" data-view="explore">
-          <span class="nav-icon" aria-hidden="true">⌖</span><span>展馆地图</span>
+          <span class="nav-icon" aria-hidden="true"><svg class="px-icon" viewBox="0 0 8 8" shape-rendering="crispEdges"><path d="M2 0h4v1H2zM1 1h6v1H1zM1 2h2v1H1zM5 2h2v1H5zM1 3h6v1H1zM2 4h4v1H2zM3 5h2v1H3zM3 6h2v1H3zM3 7h2v1H3z"/></svg></span><span>展馆地图</span>
         </button>
         <button class="nav-item" data-view="schedule">
-          <span class="nav-icon" aria-hidden="true">◷</span><span>日程导航</span>
+          <span class="nav-icon" aria-hidden="true"><svg class="px-icon" viewBox="0 0 8 8" shape-rendering="crispEdges"><path d="M2 0h4v1H2zM1 1h1v1H1zM6 1h1v1H6zM0 2h1v4H0zM7 2h1v4H7zM1 6h1v1H1zM6 6h1v1H6zM2 7h4v1H2zM3 2h1v3H3zM4 4h2v1H4z"/></svg></span><span>日程导航</span>
         </button>
         <button class="nav-item" data-view="plan">
-          <span class="nav-icon" aria-hidden="true">✓</span><span>我的计划</span>
+          <span class="nav-icon" aria-hidden="true"><svg class="px-icon" viewBox="0 0 8 8" shape-rendering="crispEdges"><path d="M1 0h1v8H1zM2 0h5v3H2zM0 7h4v1H0z"/></svg></span><span>我的计划</span>
           <span id="planBadge" class="nav-badge" hidden>0</span>
         </button>
       </nav>
 
       <div class="sidebar-spacer"></div>
       <button id="openProfileBtn" class="profile-mini" type="button">
-        <span id="profileAvatar" class="profile-avatar">访</span>
+        <span id="profileAvatar" class="profile-avatar">🙂</span>
         <span><strong id="profileRoleLabel">访客画像</strong><small id="profileInterestLabel">设置兴趣后获得推荐</small></span>
-        <span aria-hidden="true">›</span>
+        <span aria-hidden="true">▶</span>
       </button>
       <p class="sidebar-note">非官方辅助工具<br/>数据以主办方最新发布为准</p>
     </aside>
@@ -46,7 +51,7 @@
     <main class="main-shell">
       <header class="topbar">
         <div>
-          <p class="top-kicker">WORLD ARTIFICIAL INTELLIGENCE CONFERENCE 2026</p>
+          <p class="top-kicker">WAIC 2026 &middot; PRESS START</p>
           <h1 id="pageTitle">为我推荐</h1>
         </div>
         <div class="top-actions">
@@ -55,7 +60,7 @@
             <span id="syncText">Excel 日程表 · 175 场</span>
           </button>
           <button id="quickSearchBtn" class="icon-button" type="button" aria-label="全局搜索" title="搜索">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21 21-4.3-4.3m2.3-5.2a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0Z"/></svg>
+            <svg viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><path d="M2 0h3v1H2zM1 1h1v1H1zM5 1h1v1H5zM1 2h1v1H1zM5 2h1v1H5zM1 3h1v1H1zM5 3h1v1H5zM2 4h3v1H2zM5 5h2v1H5zM6 6h2v1H6z"/></svg>
           </button>
         </div>
       </header>
@@ -64,10 +69,10 @@
   </div>
 
   <nav class="mobile-nav" aria-label="移动端主导航">
-    <button class="mobile-nav-item active" data-view="recommend"><span>✦</span><small>推荐</small></button>
-    <button class="mobile-nav-item" data-view="explore"><span>⌖</span><small>展馆</small></button>
-    <button class="mobile-nav-item" data-view="schedule"><span>◷</span><small>日程</small></button>
-    <button class="mobile-nav-item" data-view="plan"><span>✓</span><small>计划</small></button>
+    <button class="mobile-nav-item active" data-view="recommend"><span><svg class="px-icon" viewBox="0 0 8 8" shape-rendering="crispEdges"><path d="M1 1h2v1H1zM5 1h2v1H5zM0 2h8v2H0zM1 4h6v1H1zM2 5h4v1H2zM3 6h2v1H3z"/></svg></span><small>推荐</small></button>
+    <button class="mobile-nav-item" data-view="explore"><span><svg class="px-icon" viewBox="0 0 8 8" shape-rendering="crispEdges"><path d="M2 0h4v1H2zM1 1h6v1H1zM1 2h2v1H1zM5 2h2v1H5zM1 3h6v1H1zM2 4h4v1H2zM3 5h2v1H3zM3 6h2v1H3zM3 7h2v1H3z"/></svg></span><small>展馆</small></button>
+    <button class="mobile-nav-item" data-view="schedule"><span><svg class="px-icon" viewBox="0 0 8 8" shape-rendering="crispEdges"><path d="M2 0h4v1H2zM1 1h1v1H1zM6 1h1v1H6zM0 2h1v4H0zM7 2h1v4H7zM1 6h1v1H1zM6 6h1v1H6zM2 7h4v1H2zM3 2h1v3H3zM4 4h2v1H4z"/></svg></span><small>日程</small></button>
+    <button class="mobile-nav-item" data-view="plan"><span><svg class="px-icon" viewBox="0 0 8 8" shape-rendering="crispEdges"><path d="M1 0h1v8H1zM2 0h5v3H2zM0 7h4v1H0z"/></svg></span><small>计划</small></button>
   </nav>
 
   <div id="drawerBackdrop" class="backdrop" hidden></div>
@@ -82,24 +87,24 @@
   <div id="profileModal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="profileTitle">
     <div class="modal-card profile-modal-card">
       <div class="modal-head">
-        <div><p class="eyebrow">30 秒兴趣画像</p><h2 id="profileTitle">告诉我你来 WAIC 想得到什么</h2></div>
+        <div><p class="eyebrow">NEW GAME · 30 秒画像</p><h2 id="profileTitle">创建你的逛展角色卡</h2></div>
         <button id="closeProfileBtn" class="icon-button" type="button" aria-label="关闭">×</button>
       </div>
       <div class="profile-section">
-        <h3>1. 你的身份</h3>
+        <h3>1. 选择你的角色</h3>
         <div id="roleOptions" class="option-grid role-grid"></div>
       </div>
       <div class="profile-section">
-        <h3>2. 最想看的方向 <small>建议选 3–5 个</small></h3>
+        <h3>2. 加点兴趣技能 <small>建议选 3–5 个</small></h3>
         <div id="interestOptions" class="chip-grid"></div>
       </div>
       <div class="profile-section">
-        <h3>3. 此行主要目标</h3>
+        <h3>3. 本次冒险目标</h3>
         <div id="goalOptions" class="option-grid goal-grid"></div>
       </div>
       <div class="modal-actions">
         <button id="resetProfileBtn" class="button secondary" type="button">恢复默认</button>
-        <button id="saveProfileBtn" class="button primary" type="button">生成我的推荐</button>
+        <button id="saveProfileBtn" class="button primary" type="button">生成我的推荐 ▶</button>
       </div>
     </div>
   </div>
@@ -107,7 +112,7 @@
   <div id="searchModal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="searchTitle">
     <div class="modal-card search-modal-card">
       <div class="search-command-head">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21 21-4.3-4.3m2.3-5.2a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0Z"/></svg>
+        <svg viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><path d="M2 0h3v1H2zM1 1h1v1H1zM5 1h1v1H5zM1 2h1v1H1zM5 2h1v1H5zM1 3h1v1H1zM5 3h1v1H5zM2 4h3v1H2zM5 5h2v1H5zM6 6h2v1H6z"/></svg>
         <input id="globalSearchInput" type="search" placeholder="搜索展商、展位、论坛、赛道……" autocomplete="off" />
         <button id="closeSearchBtn" class="kbd-button" type="button">ESC</button>
       </div>
