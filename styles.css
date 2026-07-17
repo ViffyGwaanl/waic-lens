@@ -153,6 +153,12 @@ svg{display:block}
   width:40px;height:40px;display:grid!important;place-items:center;font-size:20px;
   background:var(--panel);border:var(--bw) solid var(--ink);
 }
+.sidebar-link{
+  display:flex;align-items:center;gap:8px;margin-top:10px;padding:9px 11px;
+  font-size:11px;color:#c9bfdd;border:var(--bw) dashed var(--night-line);transition:.12s;
+}
+.sidebar-link:hover{color:var(--star);border-color:var(--star)}
+.sidebar-link span{color:var(--star)}
 .sidebar-note{font-size:10px;line-height:1.8;color:#a99bc7;padding:14px 4px 0;margin:0}
 
 /* ---------- 顶栏 ---------- */
@@ -906,6 +912,30 @@ svg{display:block}
 .toast::before{content:"▶";position:absolute;left:12px;top:13px;font-size:9px;color:var(--star);animation:px-blink 1s steps(1) infinite}
 .toast.show{transform:translate(-50%,0);opacity:1}
 
+/* ---------- 页脚（社区 / 关于） ---------- */
+.site-footer{padding:0 32px 60px;max-width:1620px;margin:0 auto}
+.footer-card{
+  display:grid;grid-template-columns:minmax(0,1fr) auto;gap:26px;align-items:center;
+  padding:22px;background:var(--panel);border:3px solid var(--ink);box-shadow:6px 6px 0 var(--shadow-soft);
+}
+.footer-kicker{margin:0 0 12px;font-family:var(--arcade);font-size:8px;letter-spacing:1px;color:var(--pink-deep)}
+.footer-kicker::after{content:"▮";margin-left:6px;animation:px-blink 1.2s steps(1) infinite}
+.footer-info h2{margin:0 0 10px;font-size:20px}
+.footer-info h2::before{content:"◆ ";color:var(--pink);font-size:14px}
+.footer-desc{margin:0 0 18px;font-size:12px;color:var(--muted);line-height:1.8;max-width:460px}
+.footer-actions{display:flex;gap:12px;flex-wrap:wrap}
+.qr-grid{display:grid;grid-template-columns:repeat(3,138px);gap:14px}
+.qr-tile{
+  margin:0;padding:8px;text-align:center;background:#fff;
+  border:var(--bw) solid var(--ink);box-shadow:3px 3px 0 var(--shadow-soft);
+}
+.qr-tile img{display:block;width:100%;height:auto}
+.qr-tile figcaption{margin-top:8px}
+.qr-tile strong{display:block;font-size:11px}
+.qr-tile span{display:block;font-size:10px;color:var(--muted);margin-top:3px}
+.footer-note{margin:12px 2px 0;font-size:10px;color:var(--muted)}
+.footer-note::before{content:"▶ ";color:var(--pink);font-size:8px}
+
 /* ---------- 移动端底栏 ---------- */
 .mobile-nav{display:none}
 
@@ -915,6 +945,7 @@ svg{display:block}
 @media(max-width:1180px){
   :root{--sidebar:218px}
   .page{padding-left:22px;padding-right:22px}
+  .site-footer{padding-left:22px;padding-right:22px}
   .topbar{padding-left:22px;padding-right:22px}
   .card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .explore-layout{grid-template-columns:300px minmax(0,1fr)}
@@ -963,7 +994,10 @@ svg{display:block}
   .topbar h1{font-size:19px}
   .status-button{max-width:158px;padding:8px 10px}
   .status-button span:last-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .page{padding:16px 13px 96px}
+  .page{padding:16px 13px 40px}
+  .site-footer{padding:0 13px 40px}
+  .footer-card{grid-template-columns:1fr;gap:18px}
+  .qr-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
   .hero{padding:22px 18px 34px;min-height:0}
   .hero h2{font-size:24px}
   .hero-side{display:block}
@@ -1033,7 +1067,7 @@ svg{display:block}
 @media print{
   body{background:#fff}
   .sidebar,.mobile-nav,.topbar,.toolbar,.hero-actions,.plan-head-actions,
-  .remove-button,.star-button,.section-link,.detail-drawer,.backdrop,.modal,.toast{display:none!important}
+  .remove-button,.star-button,.section-link,.detail-drawer,.backdrop,.modal,.toast,.site-footer{display:none!important}
   .app-shell{display:block}
   .main-shell{grid-column:auto}
   .page{padding:0;max-width:none}

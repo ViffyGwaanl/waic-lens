@@ -1,6 +1,8 @@
-# WAIC Lens · 展馆与日程导航 v1.3
+# WAIC Lens · 展馆与日程导航
 
-这是一个基于用户提供的 WAIC 2026 展馆平面图、963 家展商资料和项目内置论坛日程表制作的非官方交互式工具。
+> 🕹️ **在线体验**：<https://waic.papertok.ai/> ｜ ⭐ **开源仓库**：<https://github.com/ViffyGwaanl/waic-lens>
+
+这是一个基于用户提供的 WAIC 2026 展馆平面图、963 家展商资料和项目内置论坛日程表制作的非官方交互式工具，界面采用可爱像素游戏风格。
 
 ## 本版的核心调整
 
@@ -82,6 +84,16 @@ python tools/build_official_forums.py
 - PWA 离线缓存，包括论坛源表下载。
 
 本工具不是大会官方产品；最新安排以 WAIC 官方网站和现场通知为准。
+
+## 联系与社区
+
+欢迎 Star 本仓库、提 Issue，或扫码交流：
+
+| 个人微信（Gwaanl） | 公众号（书同文Suwin） | 微信交流群（WAIC Lens） |
+| :---: | :---: | :---: |
+| <img src="assets/qr/wechat-gwaanl.png" alt="个人微信 Gwaanl 二维码" width="200" /> | <img src="assets/qr/mp-suwin.jpg" alt="公众号 书同文Suwin 二维码" width="200" /> | <img src="assets/qr/group-waic-lens.png" alt="WAIC Lens 微信群二维码" width="200" /> |
+
+群二维码 7 天内有效（2026-07-24 前）；过期后请加个人微信 **Gwaanl**，备注「WAIC」拉群。
 
 ## 开源许可
 
