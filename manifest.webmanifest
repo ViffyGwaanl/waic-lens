@@ -1,0 +1,17 @@
+{
+  "name": "WAIC Lens · 展馆与日程导航",
+  "short_name": "WAIC Lens",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f4fb",
+  "theme_color": "#5b21b6",
+  "description": "WAIC 2026 展馆与日程导航；论坛基础数据来自项目内置 Excel，官方详情只展示可核验记录。",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <meta name="theme-color" content="#5b21b6" />
+  <meta name="description" content="WAIC 2026 交互式展馆、展商与日程导航；论坛基础数据来自项目内置 Excel，官方详情只展示可核验来源" />
+  <title>WAIC Lens · 展馆与官方详情严格模式</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="主导航">
+      <a class="brand" href="#recommend" data-nav="recommend" aria-label="WAIC Lens 首页">
+        <span class="brand-mark">W</span>
+        <span class="brand-copy"><strong>WAIC Lens</strong><small>展馆 × 日程 × 兴趣</small></span>
+      </a>
+
+      <nav class="side-nav">
+        <button class="nav-item active" data-view="recommend">
+          <span class="nav-icon" aria-hidden="true">✦</span><span>为我推荐</span>
+        </button>
+        <button class="nav-item" data-view="explore">
+          <span class="nav-icon" aria-hidden="true">⌖</span><span>展馆地图</span>
+        </button>
+        <button class="nav-item" data-view="schedule">
+          <span class="nav-icon" aria-hidden="true">◷</span><span>日程导航</span>
+        </button>
+        <button class="nav-item" data-view="plan">
+          <span class="nav-icon" aria-hidden="true">✓</span><span>我的计划</span>
+          <span id="planBadge" class="nav-badge" hidden>0</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-spacer"></div>
+      <button id="openProfileBtn" class="profile-mini" type="button">
+        <span id="profileAvatar" class="profile-avatar">访</span>
+        <span><strong id="profileRoleLabel">访客画像</strong><small id="profileInterestLabel">设置兴趣后获得推荐</small></span>
+        <span aria-hidden="true">›</span>
+      </button>
+      <p class="sidebar-note">非官方辅助工具<br/>数据以主办方最新发布为准</p>
+    </aside>
+
+    <main class="main-shell">
+      <header class="topbar">
+        <div>
+          <p class="top-kicker">WORLD ARTIFICIAL INTELLIGENCE CONFERENCE 2026</p>
+          <h1 id="pageTitle">为我推荐</h1>
+        </div>
+        <div class="top-actions">
+          <button id="syncBtn" class="status-button" type="button" title="下载项目内置日程表：WAIC2026_论坛日程表（175场）.xlsx">
+            <span id="syncDot" class="status-dot loading"></span>
+            <span id="syncText">Excel 日程表 · 175 场</span>
+          </button>
+          <button id="quickSearchBtn" class="icon-button" type="button" aria-label="全局搜索" title="搜索">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21 21-4.3-4.3m2.3-5.2a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0Z"/></svg>
+          </button>
+        </div>
+      </header>
+      <div id="page" class="page" aria-live="polite"></div>
+    </main>
+  </div>
+
+  <nav class="mobile-nav" aria-label="移动端主导航">
+    <button class="mobile-nav-item active" data-view="recommend"><span>✦</span><small>推荐</small></button>
+    <button class="mobile-nav-item" data-view="explore"><span>⌖</span><small>展馆</small></button>
+    <button class="mobile-nav-item" data-view="schedule"><span>◷</span><small>日程</small></button>
+    <button class="mobile-nav-item" data-view="plan"><span>✓</span><small>计划</small></button>
+  </nav>
+
+  <div id="drawerBackdrop" class="backdrop" hidden></div>
+  <aside id="detailDrawer" class="detail-drawer" aria-hidden="true" aria-label="详情">
+    <div class="drawer-head">
+      <span id="drawerType" class="eyebrow">详情</span>
+      <button id="closeDrawerBtn" class="icon-button" type="button" aria-label="关闭详情">×</button>
+    </div>
+    <div id="drawerContent" class="drawer-content"></div>
+  </aside>
+
+  <div id="profileModal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="profileTitle">
+    <div class="modal-card profile-modal-card">
+      <div class="modal-head">
+        <div><p class="eyebrow">30 秒兴趣画像</p><h2 id="profileTitle">告诉我你来 WAIC 想得到什么</h2></div>
+        <button id="closeProfileBtn" class="icon-button" type="button" aria-label="关闭">×</button>
+      </div>
+      <div class="profile-section">
+        <h3>1. 你的身份</h3>
+        <div id="roleOptions" class="option-grid role-grid"></div>
+      </div>
+      <div class="profile-section">
+        <h3>2. 最想看的方向 <small>建议选 3–5 个</small></h3>
+        <div id="interestOptions" class="chip-grid"></div>
+      </div>
+      <div class="profile-section">
+        <h3>3. 此行主要目标</h3>
+        <div id="goalOptions" class="option-grid goal-grid"></div>
+      </div>
+      <div class="modal-actions">
+        <button id="resetProfileBtn" class="button secondary" type="button">恢复默认</button>
+        <button id="saveProfileBtn" class="button primary" type="button">生成我的推荐</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="searchModal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="searchTitle">
+    <div class="modal-card search-modal-card">
+      <div class="search-command-head">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21 21-4.3-4.3m2.3-5.2a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0Z"/></svg>
+        <input id="globalSearchInput" type="search" placeholder="搜索展商、展位、论坛、赛道……" autocomplete="off" />
+        <button id="closeSearchBtn" class="kbd-button" type="button">ESC</button>
+      </div>
+      <div id="globalSearchResults" class="search-results"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="data/exhibitors.js"></script>
+  <script src="data/halls.js"></script>
+  <script src="data/forums.js"></script>
+  <script src="data/official-forums.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
